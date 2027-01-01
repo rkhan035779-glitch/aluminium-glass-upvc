@@ -1,0 +1,1 @@
+Upload one image per service using the exact filenames listed in content.json. Also upload hero.jpg for the homepage banner.
